@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.pyc
+
+# Environment files and secrets
+.env
+.env.*
+
+# Node.js dependencies
+node_modules/
+
+# Operating system generated files
+.DS_Store
+Thumbs.db
