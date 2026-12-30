@@ -249,3 +249,5 @@ data/processed/
 ml-service/models/*.joblib
 
 node_modules/
+dist/
+.env

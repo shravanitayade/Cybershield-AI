@@ -1,0 +1,170 @@
+.app {
+  min-height: 100vh;
+}
+
+.header {
+  background: #101b2a;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  border-bottom: 1px solid #283c52;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.shield-icon {
+  color: #57d5bf;
+  font-size: 30px;
+}
+
+.header p {
+  color: #adc2d5;
+  margin: 10px 0 0;
+}
+
+.container {
+  width: min(100% - 32px, 760px);
+  margin: 44px auto;
+}
+
+.analyzer-card {
+  background: #17273a;
+  border: 1px solid #31445c;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.15);
+}
+
+.analyzer-card h2 {
+  margin-top: 0;
+  font-size: 24px;
+}
+
+.description {
+  color: #b5c6d7;
+  line-height: 1.6;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+label {
+  font-weight: 600;
+}
+
+textarea {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #51657c;
+  background: #101b2a;
+  color: #f1f6fb;
+  font: inherit;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+textarea:focus {
+  outline: 2px solid #57a5e4;
+  outline-offset: 2px;
+}
+
+.character-count {
+  margin: 0;
+  text-align: right;
+  color: #9db1c6;
+  font-size: 13px;
+}
+
+button {
+  background: #287ab9;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 14px 20px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: #358bd0;
+}
+
+button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.result-card {
+  margin-top: 24px;
+  padding: 20px;
+  border: 1px solid #3c526b;
+  background: #101b2a;
+  border-radius: 12px;
+}
+
+.result-card h2 {
+  margin-top: 0;
+  font-size: 20px;
+}
+
+.result-card p {
+  line-height: 1.6;
+}
+
+.spam {
+  color: #ffb56c;
+}
+
+.ham {
+  color: #6ce1b0;
+}
+
+.note {
+  color: #acbfd1;
+  font-size: 13px;
+}
+
+.error {
+  color: #ffc0b5;
+  background: #4a272c;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.privacy-note {
+  color: #9db1c6;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-top: 24px;
+}
+
+@media (max-width: 600px) {
+  .container {
+    margin: 20px auto;
+  }
+
+  .analyzer-card {
+    padding: 18px;
+  }
+
+  .brand h1 {
+    font-size: 23px;
+  }
+}
