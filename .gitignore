@@ -247,3 +247,5 @@ data/processed/
 
 # Generated machine learning artifacts
 ml-service/models/*.joblib
+
+node_modules/
